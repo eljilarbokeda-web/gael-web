@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aura_fashion</title>
+    <link rel="shortcut icon" href="./img/au.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+     rel="stylesheet" 
+     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+     crossorigin="anonymous">
+</head>
+<body>
+ 
+ <div class="barra">
+    <img src="./img/receptor-de-telefono.png" id= "telefono" alt="telefono" srcset="./img/receptor-de-telefono.png">numero unico
+ </div>  
+ <section>
+<div class="logo">
+   <img src="./img/fo.png"id="logo" alt="" srcset="">
+   </div>
+   <img src="./img/empty-cart_4555999.png" class="carrito" alt="imagen de un carrito de compra" srcset="">
+  <span class="carrito-count">0</span>
+ </section> 
+
+ <!-- lista del carrito -->
+  <div id="contenedor-carrito">
+  <table id="lista-carrito" class="table">
+  <thead>
+    <tr>
+      <th scop="col">Imagen</th>
+      <th scope="col">Nombre</th>
+      <th scope="col">Precio</th>
+      <th scope="col">Cantidad</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+<div id="total-carrito">Total: $0.00</div>  
+</div>
+
+
+
+ <!--barra de navega-->
+<header>
+
+ <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">AURA</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">INICIO</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">NOSOTROS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">BODEGA</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            MODA
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">NIÑ@S</a></li>
+            <li><a class="dropdown-item" href="#">DAMA</a></li>
+            <li><a class="dropdown-item" href="#">CABALLERO</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav> 
+
+</header>
+<!--termina barra-->
+
+<!--carrusel-->
+<div id="container">
+   <div id="carouselExampleAutoplaying" class="carousel slide active" data-bs-ride="carousel" data-bs-interval="3000">
+      <div class="carrusel">
+         <div class="carousel-item active">
+            <img src="./img/pexels-cottonbro-4880411.jpg" class="d-block w-100 img-fuid" alt="...">
+         </div>
+         <div class="carousel-item">
+            <img src="./img/pexels-cristian-rojas-8030173.jpg" class="d-block w-100 img-fuid" alt="...">
+         </div>
+         <div class="carousel-item">
+            <img src="./img/pexels-shvetsa-5325710.jpg" class="d-block w-100 img-fuid" alt="...">
+         </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+         data-bs-slide="prev">
+         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+         data-bs-slide="next">
+         <span class="carousel-control-next-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Next</span>
+      </button>
+   </div>
+</div>
+<!--fin carrusel-->
+<!--tarjetas-->
+<section>
+  <div class="tarjetas">
+    <div class="row h-100">
+      <!--inicio-->
+      <div class="col-6 col-md-3 mb-5 rounded d-flex h-100 producto">
+        <div class="card" style="width: 18rem;">
+        <img src="./img/epm.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class= "card-title">fotografia</h5>
+          <p class="precio">4500</p>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary" data-id="1">agregar al carrito</a>
+        </div>
+      </div>
+      </div>
+      <div class="col-6 col-md-3 mb-5 rounded d-flex h-100 producto">
+        <div class="card" style="width: 18rem;">
+        <img src="./img/receptor-de-telefono.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">fotografia</h5>
+          <p class="precio">4500</p>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary" data-id="2">agregar al carrito</a>
+        </div>
+      </div>
+      </div>
+       <!--fin-->
+    </div>
+  </div>
+</section>
+<footer>
+  eljilarbokeda@gmail.com
+</footer>
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+ integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+ crossorigin="anonymous"></script>
+ <script src="./js/index.js"></script> 
+</body>
+
+</html>

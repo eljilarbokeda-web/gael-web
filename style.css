@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.barra{
+    width: 105%;
+    height: 50px;
+    background:linear-gradient(to right,rgb(249, 220, 250),black);
+
+}
+
+#telefono{
+    height: 20px;
+    width: 20px;
+    object-fit: cover;
+    margin-left: 30px;
+    margin-top: 5px;
+}
+
+.numerodecel{
+    margin-left: 57px;
+    margin-top: -17px
+    
+
+ 
+}
+
+.carrusel{
+    width: 90%;
+    height: 400px;
+    
+}
+
+.tarjeta {
+    width: 1px;
+}
+
+.d-block {
+    width: 100%;
+    height: 400px;
+}
+/* estilos del carrito */
+.carrito {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    margin-left: 900px;
+    right: 40px;
+    top: 90px;
+    cursor: pointer;
+
+}
+.carrito-count {
+    position: absolute;
+   right: 48px;
+   top: 70px;
+   
+}
+
+
+#contenedor-carrito{
+    position: absolute;
+    right: 50px;
+    width: 360px;
+    height: 90px;
+    z-index: 10000;
+    top: 140px;
+    display: flex;
+    cursor: pointer;
+}
+
+
+#carrito:hover {
+    display: flex;
+}
+
+footer {
+    background-color: blanchedalmond;
+    height: 10rem;
+    width: 100%;
+    text-align: center;
+    padding: 30px;
+}
