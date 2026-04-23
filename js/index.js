@@ -110,7 +110,7 @@ document.addEventListener("DOMContentLoaded",(e)=>{
             console.log(sumatotal);
             Total_productos.textContent = `Total: $${sumatotal}`;
 
-            tbody.appendChild(row);//agregar un hijo
+            tbody.appendChild(row);//agregar un hijO
             
             });
 
